@@ -1,0 +1,243 @@
+{
+  "main": {
+    "id": "85c21c06c7226f1b",
+    "type": "split",
+    "children": [
+      {
+        "id": "59bd8905461212f3",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c4725ef0446a91aa",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Common Shell Payloads.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Common Shell Payloads"
+            }
+          },
+          {
+            "id": "46de40e2c43f7f05",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Netcat reverse shell.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Netcat reverse shell"
+            }
+          },
+          {
+            "id": "0be972d897862d49",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Socat.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Socat"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "5104f4648911054a",
+    "type": "split",
+    "children": [
+      {
+        "id": "055bef9e60f5625c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "fd07f4556c396033",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "416971e168823cca",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "7b7c0c3a6230de74",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "f112d3466b841a19",
+    "type": "split",
+    "children": [
+      {
+        "id": "9fcaa6e40266b2a7",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "320f0030f80c9be9",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Introduction to OS.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Introduction to OS"
+            }
+          },
+          {
+            "id": "3015c879e27cada3",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Introduction to OS.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Introduction to OS"
+            }
+          },
+          {
+            "id": "a86021e4bd8e6b12",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "dd9fc870af948287",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Introduction to OS.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Introduction to OS"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:Create new base": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false
+    }
+  },
+  "active": "c4725ef0446a91aa",
+  "lastOpenFiles": [
+    "README.md",
+    "Socat.md",
+    "Netcat reverse shell.md",
+    "Common Shell Payloads.md",
+    "What the shell (THM room - Reverse Shells).md",
+    "Socat reverse shell.md",
+    "Nmap scan phases.md",
+    "Netcat.md",
+    "Firewalls.md",
+    "Nmap.md",
+    "Subnetting (Cheatsheet).md",
+    "Host Discovery or Ping Scanning.md",
+    "Dictionaries.md",
+    "Looping techniques.md",
+    "TCP  IP suite.md",
+    "Process management (Linux).md",
+    "Assembly.md",
+    "TLS or SSL protocol.md",
+    "SSH in depth.md",
+    "TCP/IP suite.md",
+    "TCP",
+    "Regular expressions.md",
+    "hexdump.md",
+    "Base64.md",
+    "Lists.md",
+    "Subdomain enumeration.md",
+    "Passive Reconnaisance.md",
+    "Untitled.base",
+    "Untitled",
+    "Pasted image 20250729200212.png",
+    "Pasted image 20250729194916.png",
+    "Pasted image 20250716170140.png",
+    "Pasted image 20250716115306.png",
+    "Pasted image 20250716115036.png",
+    "Pasted image 20250705093109.png",
+    "Pasted image 20250715165412.png",
+    "Pasted image 20250715165359.png",
+    "Pasted image 20250715164104.png",
+    "Pasted image 20250715163657.png"
+  ]
+}
