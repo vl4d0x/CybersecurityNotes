@@ -8,48 +8,45 @@
         "type": "tabs",
         "children": [
           {
-            "id": "c4725ef0446a91aa",
+            "id": "10b66cf424af0125",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Common Shell Payloads.md",
+                "file": "How the web works.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Common Shell Payloads"
+              "title": "How the web works"
             }
           },
           {
-            "id": "46de40e2c43f7f05",
+            "id": "ea1e37ee35d7b06c",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Netcat reverse shell.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Netcat reverse shell"
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
             }
           },
           {
-            "id": "0be972d897862d49",
+            "id": "2c488fb15333c99d",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Socat.md",
+                "file": "Subdomain Enumeration.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Socat"
+              "title": "Subdomain Enumeration"
             }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -81,7 +78,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "subdom",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -198,13 +195,23 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "c4725ef0446a91aa",
+  "active": "2c488fb15333c99d",
   "lastOpenFiles": [
-    "README.md",
+    "TLS or SSL protocol.md",
+    "Subdomain Enumeration.md",
+    "Recon.md",
+    "How the web works.md",
+    "Web security.md",
+    "Git.md",
     "Socat.md",
-    "Netcat reverse shell.md",
-    "Common Shell Payloads.md",
+    "devSLASHtcp for stablish a connection in bash.md",
+    "DNS record types.md",
     "What the shell (THM room - Reverse Shells).md",
+    "Netcat reverse shell.md",
+    "How linux works.md",
+    "File descriptors (fd).md",
+    "Common Shell Payloads.md",
+    "README.md",
     "Socat reverse shell.md",
     "Nmap scan phases.md",
     "Netcat.md",
@@ -216,17 +223,7 @@
     "Looping techniques.md",
     "TCP  IP suite.md",
     "Process management (Linux).md",
-    "Assembly.md",
-    "TLS or SSL protocol.md",
-    "SSH in depth.md",
-    "TCP/IP suite.md",
     "TCP",
-    "Regular expressions.md",
-    "hexdump.md",
-    "Base64.md",
-    "Lists.md",
-    "Subdomain enumeration.md",
-    "Passive Reconnaisance.md",
     "Untitled.base",
     "Untitled",
     "Pasted image 20250729200212.png",

@@ -27,13 +27,25 @@ Depending on the cipher suite, the process may be different.
 The RSA is considered insecure because if someone gets the private key, he can decrypt your messages.
 You can record messages and later get the key, so you can decrypt it, haha.
 
-RSA is used before TLS1.3
-In TLS1.3 almost everything is encrypted after server hello.
+#### Key exchange
+We have several algorithms we can use to exchange keys
 
-#### 1. The 'client hello' message:
-The client sends a hello message containing:
-- Which TLS versions it supports
-- Cipher suites supported
-- String of random bytes called "client random"
+One of them is: **RSA**. 
+
+#### TLS certificate
+
+##### RSA (TLS <1.3)
+Using RSA the algorithm follows the next instructions:
+
+The original website provide the CA a digital signature, which contains a public key, to encrypt a message. The client encrypts the message and sends a "challenge". 
+
+If the website is able to send back the decrypted message, then it is the true server
+_Vulnerability ->_ A hacker can sniff in the network for 5 years, and then hack the server and own the private key, this way, he can decrypt the 5 years messages ;0.
+That's why RSA is not longer used in modern servers (but maybe it is, I've seen it in ssh multiple times).
+
+##### Diffie-Hellman + Signatures (TLS > 1.3)
+Diffie-Hellman is a mathematical problem that is the foundation for many cryptographic protocols (such as tls).
+
+There are some mathematical operations for secret key exchange, it seems like magic, let's learn it if we need so.
 
 

@@ -23,9 +23,15 @@ You can imagine it as this:
 .>&y
 y = Where you want to redirect, the stdout
 
+If you do not specify a number, then it will refer to stdin or stdout respectively.
+`>` redirect stdout
+`<` redirect stdin
+to certain fd, of course
+
+###### Explicit syntax
 Syntax for copying a fd:
 exec x>&y
-x = the new fd
+x = new or existent fd
 y = the fd that is going to be copied to x
 
 Note -> If you add a '-' at the end of the command, you close the y fd too.
@@ -33,6 +39,5 @@ Note -> If you add a '-' at the end of the command, you close the y fd too.
 Syntax for closing a fd:
 exec x>&-
 x = the fd you want to close
-
 
 

@@ -5,7 +5,6 @@ The different types of record is basically the instruction the dns server will p
 - _CNAMES_ -> Creating aliasses
 - _MX_ -> Email routing
 - _NS_-> Gives us the Authorative Server
-- 
 
 #### 4 DNS servers
 
